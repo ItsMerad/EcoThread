@@ -73,13 +73,6 @@ Geliştirme
 - Yeni kategori eklemek için `PRODUCT_CATEGORIES` sözlüğüne bir anahtar ekleyin ve ortalama ağırlığı atayın.
 - Materyal EF değerlerini `hesaplama.py` içinde güncelleyebilirsiniz.
 
-İleri İyileştirme Fikirleri
-- Sonuçları CSV/JSON olarak kaydetme.
-- Materyal seçimi sırasında görsel ikonlar gösterme.
-- Sonuçlar için grafiksel gösterim ekleme (matplotlib).
-
-Katkıda Bulunma
-- Fork -> branch -> pull request akışı ile katkı beklenir. Basit hatalar veya öneriler için issue açın.
 
 Lisans
 - Bu proje MIT lisansı ile lisanslanmıştır.
